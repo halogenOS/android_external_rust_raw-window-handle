@@ -1,0 +1,15 @@
+{
+  "features": [
+    "alloc",
+    "std"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "package": {
+    "raw-window-handle": {
+      "license_text": [
+        "LICENSE-APACHE.md"
+      ]
+    }
+  }
+}
